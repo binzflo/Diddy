@@ -1,0 +1,35 @@
+while wait() do
+local args = {
+    "Floor1",
+    10
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("Bases"):WaitForChild("UpgradeEntity"):FireServer(unpack(args))
+end
+while wait() do
+local args = {
+    "Floor1",
+    10
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("Bases"):WaitForChild("UpgradeEntity"):FireServer(unpack(args))
+end
+while wait() do
+local args = {
+    "Floor1",
+    10
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("Bases"):WaitForChild("UpgradeEntity"):FireServer(unpack(args))
+end
+while wait() do
+local args = {
+    "Floor1",
+    10
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("Bases"):WaitForChild("UpgradeEntity"):FireServer(unpack(args))
+end
+while wait() do
+local args = {
+    "Floor1",
+    10
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("Bases"):WaitForChild("UpgradeEntity"):FireServer(unpack(args))
+end
